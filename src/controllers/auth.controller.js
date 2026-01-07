@@ -48,7 +48,7 @@ const login = async (req, res) => {
   }
 };
 
-const register = async (req, res) => {
+const createUser = async (req, res) => {
   try {
     const { email, password } = req.body;
 
@@ -89,6 +89,6 @@ const register = async (req, res) => {
 };
 
 module.exports = {
-  register,
+  createUser,
   login
 };
