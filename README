@@ -1,4 +1,4 @@
-#Innstalación y ejecución
+# Innstalación y ejecución
 - Clonar el repositorio
     git clone https://github.com/AbrahamzzZ/GestorTareas-Backend.git
     cd Backend
@@ -19,5 +19,5 @@ Este comando creará el archivo dev.db (SQLite) y las tablas necesarias.
     npm run dev
 
 
-#Endpoints disponibles
+# Endpoints disponibles
 Para probar los endpoints, diríjase a la carpeta postman, donde encontrará la colección de Postman con todos los endpoints configurados. Importe la colección en Postman y ejecute las peticiones según corresponda.
